@@ -6,22 +6,22 @@ export type ShowStatus = "상영중" | "종영";
 
 export type Movie = {
   id: number;
-  moviename: string;
+  title: string;
   genre: Genre;
   rating: AgeRating;
   status: ShowStatus;
   runtime: number;
-  poster: ImageBitmap;
+  poster: string;
   plot: string;
-  castmember: string;
-  riview: string;
+  castmember: CastMember[];
+  review: Review[];
 };
 
 export type CastMember = {
   name: string;
   gender: string;
   role: string;
-  birth: Date;
+  birth: string;
 };
 
 export type Review = {
