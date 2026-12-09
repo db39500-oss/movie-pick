@@ -28,6 +28,6 @@ export type Review = {
   context: string;
   rate: number;
   author: string;
-  date: Date;
+  date: string;
   gender: string;
 };

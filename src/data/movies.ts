@@ -23,6 +23,30 @@ export const castings: CastMember[] = [
   },
 ];
 
+export const reviews: Review[] = [
+  {
+    context: "박진감 넘쳤어요",
+    rate: 4.6,
+    author: "카리나",
+    date: "26-07-23",
+    gender: "여",
+  },
+  {
+    context: "캐릭터 묘사가 평면적이다 못해 납작해요",
+    rate: 2.7,
+    author: "류승범",
+    date: "26-08-12",
+    gender: "남",
+  },
+  {
+    context: "연기가 빛이 났어요",
+    rate: 4.7,
+    author: "고현정",
+    date: "26-10-01",
+    gender: "여",
+  },
+];
+
 export const movies: Movie[] = [
   {
     id: 1,
@@ -34,7 +58,7 @@ export const movies: Movie[] = [
     poster: "",
     plot: "멈춘 기차안에서 일어나는 미스터리 범죄 이야기",
     castmember: castings,
-    review: [],
+    review: reviews,
   },
   {
     id: 2,
@@ -42,7 +66,7 @@ export const movies: Movie[] = [
     genre: "드라마",
     rating: "15세",
     status: "상영중",
-    runtime: 114,
+    runtime: 125,
     poster: "",
     plot: "남 집 살이",
     castmember: [],
@@ -54,7 +78,7 @@ export const movies: Movie[] = [
     genre: "미스터리",
     rating: "12세",
     status: "상영중",
-    runtime: 114,
+    runtime: 95,
     poster: "",
     plot: "섬 안에서 일어난 사건들",
     castmember: [],
