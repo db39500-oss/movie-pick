@@ -17,12 +17,12 @@ export function avg_rate(r: Review[]): number {
 
 export function agelimit(s: AgeRating): string {
   if (s === "청소년 관람불가") {
-    return "bg-red-500";
+    return "청불";
   } else if (s === "15세") {
-    return "bg-yellow-500";
+    return "15세";
   } else if (s === "12세") {
-    return "bg-green-500";
+    return "12세";
   } else {
-    return "bg-blue-500";
+    return "ALL";
   }
 }
