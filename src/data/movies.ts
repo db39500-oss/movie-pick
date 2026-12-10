@@ -1,6 +1,7 @@
 import type { Movie } from "../types";
 import type { CastMember } from "../types";
 import type { Review } from "../types";
+import poster from "/source/murder.png";
 
 export const castings: CastMember[] = [
   {
@@ -55,7 +56,7 @@ export const movies: Movie[] = [
     rating: "12세",
     status: "상영중",
     runtime: 114,
-    poster: "",
+    poster: "/source/murder.png",
     plot: "멈춘 기차안에서 일어나는 미스터리 범죄 이야기",
     castmember: castings,
     review: reviews,
@@ -67,7 +68,7 @@ export const movies: Movie[] = [
     rating: "15세",
     status: "상영중",
     runtime: 125,
-    poster: "",
+    poster: "/source/parasite.png",
     plot: "남 집 살이",
     castmember: [],
     review: [],
@@ -79,7 +80,7 @@ export const movies: Movie[] = [
     rating: "12세",
     status: "상영중",
     runtime: 95,
-    poster: "",
+    poster: "/source/glassonion.png",
     plot: "섬 안에서 일어난 사건들",
     castmember: [],
     review: [],
@@ -91,7 +92,7 @@ export const movies: Movie[] = [
     rating: "15세",
     status: "종영",
     runtime: 114,
-    poster: "",
+    poster: "/source/knivesOut.png",
     plot: "누가 죽였을까",
     castmember: [],
     review: [],
