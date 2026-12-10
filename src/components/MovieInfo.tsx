@@ -29,7 +29,11 @@ export default function MovieInfo() {
         >
           {mainMovie.status}
         </span>
-        <img src={mainMovie.poster} alt="오리엔트 특급살인 포스터"></img>
+        <img
+          src={mainMovie.poster}
+          className="mt p-4 w-50 object-cover /"
+          alt="오리엔트 특급살인 포스터"
+        ></img>
       </div>
     </section>
   );
