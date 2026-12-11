@@ -6,7 +6,7 @@ export default function ReviewList() {
   const average = avg_rate(mainMovie.review);
 
   return (
-    <section className="mt-12">
+    <section id="reviews" className="mt-12">
       <h2 className="text-2xl font-bold text-white mb-5">관람객 리뷰</h2>
       <div className="mb-5">
         <p className="text-sm text-slate-400">

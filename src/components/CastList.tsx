@@ -2,7 +2,7 @@ import { castings } from "../data/movies";
 
 export default function CastList() {
   return (
-    <section className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+    <section id="cast" className="grid grid-cols-1 gap-3 sm:grid-cols-3">
       <div className="rounded-xl border border-slate-700 bg-slate-800 p-5">
         <p className="text-lg font-bold text-white">{castings[0].name}</p>
         <p className="mt-1 text-sm text-slate-300">{castings[0].role}</p>

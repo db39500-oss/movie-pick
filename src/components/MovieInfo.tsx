@@ -7,13 +7,13 @@ export default function MovieInfo() {
   const mainMovie = movies[0];
 
   return (
-    <section>
-      <div>
-        {/* 영화제목 */}
-        <h1 className="text-white">{mainMovie.title}</h1>
-
-        {/* 런타임 */}
-        <p className="text-amber-50">{runningtime(mainMovie)}</p>
+    <section className="mx-auto mt-10 max-w-5xl px-6">
+      <div className="flex items-center gap-10 rounded-2xl bg-slate-800 p-8">
+        <img
+          src={mainMovie.poster}
+          className="w-64 rounded-xl object-cover shadow-lg"
+          alt="오리엔트 특급살인 포스터"
+        ></img>
 
         {/* 연령대 */}
         <span
@@ -29,11 +29,14 @@ export default function MovieInfo() {
         >
           {mainMovie.status}
         </span>
-        <img
-          src={mainMovie.poster}
-          className="mt p-4 w-50 object-cover /"
-          alt="오리엔트 특급살인 포스터"
-        ></img>
+        {/* 영화제목 */}
+        <div className="flex-1">
+          <h1 className="mb-4 text-4xl font-bold text-white">
+            {mainMovie.title}
+          </h1>
+          {/* 런타임 */}
+          <p className="mb-4 text-amber-50">{runningtime(mainMovie)}</p>
+        </div>
       </div>
     </section>
   );
