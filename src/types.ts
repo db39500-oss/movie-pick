@@ -4,6 +4,16 @@ export type AgeRating = "12세" | "15세" | "청소년 관람불가" | "전체 �
 
 export type ShowStatus = "상영중" | "종영";
 
+export type LoadStatus = "loading" | "success" | "error";
+
+export type ViewMode = "list" | "detail";
+
+export type ReviewInput = {
+  nickname: string;
+  userRate: number;
+  userContext: string;
+};
+
 export type Movie = {
   id: number;
   title: string;
